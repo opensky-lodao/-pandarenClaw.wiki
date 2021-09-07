@@ -1,0 +1,3 @@
+Welcome to the -pandarenClaw wiki!
+The screaming pandaren claw， Food and wine are their eternal topics, but this balance was broken by Edward In 1893, when he found the screaming pandaren and painted him on canvas.
+10,000 screaming Pandaren claws are almost perfect works of art created by the artist using CAD, GAN and AI programs. It is a rare collection of NFTS housed on the Ethereum blockchain. Each piece has been carefully vetted and selected by artist Stone Free to create a flawless, unique and rare look. Join the Pandaren adventure and have a great time. Owning screaming pandaren claw grants you creative and commercial rights, as well as joining the community and collectors.
